@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gotify-maintenance
-description: Maintain SigmaOS-gotify (system): SigmaOS integration for Gotify push notifications: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-gotify (system): SigmaOS integration for Gotify push notifications: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-gotify Maintenance & Parity Skill
