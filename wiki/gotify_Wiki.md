@@ -1,6 +1,6 @@
 # SigmaOS-gotify Component Wiki
 
-SigmaOS integration for Gotify push notifications: package management, config deployment, and CLI helpers.
+Integration for Gotify push notifications: package management, config deployment, and CLI helpers.
 
 ## Overview
 

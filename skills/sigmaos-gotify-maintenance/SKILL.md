@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-gotify` code, tests, manifests, or do
 |-------|-------|
 | **Name** | `SigmaOS-gotify` |
 | **Kebab** | `gotify` |
-| **Description** | SigmaOS integration for Gotify push notifications: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for Gotify push notifications: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

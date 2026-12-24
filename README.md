@@ -1,6 +1,6 @@
 # SigmaOS-gotify
 
-- **Description:** SigmaOS integration for Gotify push notifications: package management, config deployment, and CLI helpers.
+- **Description:** Integration for Gotify push notifications: package management, config deployment, and CLI helpers.
 - **Language:** shell · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
 - **Tests:** inline/unit tests detected

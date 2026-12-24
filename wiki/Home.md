@@ -1,10 +1,10 @@
 # SigmaOS-gotify
 
-SigmaOS integration for Gotify push notifications: package management, config deployment, and CLI helpers.
+Integration for Gotify push notifications: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-gotify` — SigmaOS integration for Gotify push notifications: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-gotify` — Integration for Gotify push notifications: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
