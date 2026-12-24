@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-gotify (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-gotify (system, Shell).
 ---
 
 # SigmaOS-gotify — Debian & Linux Mint Parity Skill
